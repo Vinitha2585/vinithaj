@@ -1,0 +1,58 @@
+<h1>guess the number</h1>
+<input id="guessnumber">
+<button onclick="check()">check</button>
+<p id="result">you are wrong/right</p>
+<script>
+    //select input box,paragraph
+    var guessnumber=document.getElementById("guessnumber")
+    var result=document.getElementById("result")
+    var score=document.getElementById("score")
+    //generate random number
+    var randomnumber=Math.floor(Math.random()*10)+1
+    var totalscore=1
+    function check()
+    {
+        var enterednumber=guessnumber.value
+        if(randomnumber===enterednumber)
+        {
+            console.log("right")
+            result.textContent="right"
+            alert("you won...")
+        }
+        else
+        {
+            totalscore=totalscore-1
+            score.textContent="score:"+totalscore
+            result.textContent="wrong"
+        }
+    }
+</script>
+<h1>guess the number</h1>
+<input id="guessnumber">
+<button onclick="check()">check</button>
+<p id="result">you are wrong/right</p>
+<script>
+    //select input box,paragraph
+    var guessnumber=document.getElementById("guessnumber")
+    var result=document.getElementById("result")
+    var score=document.getElementById("score")
+    //generate random number
+    var randomnumber=Math.floor(Math.random()*10)+1
+    var totalscore=1
+    function check()
+    {
+        var enterednumber=guessnumber.value
+        if(randomnumber===enterednumber)
+        {
+            console.log("right")
+            result.textContent="right"
+            alert("you won...")
+        }
+        else
+        {
+            totalscore=totalscore-1
+            score.textContent="score:"+totalscore
+            result.textContent="wrong"
+        }
+    }
+</script>
